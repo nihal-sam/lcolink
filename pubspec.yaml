@@ -1,0 +1,45 @@
+name: lcolink
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+  # --- YOUR ADDED DEPENDENCIES ---
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  path_provider: ^2.1.2
+
+  path: ^1.9.0
+  intl: ^0.19.0
+  http: ^1.2.0
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.8
+  isar_generator: ^3.1.0
+
+flutter:
+  uses-material-design: true
+
+  # --- YOUR ASSETS ---
+  # Make sure you created the 'assets' folder and pasted logo.png inside it!
+  assets:
+    - assets/logo.png
+
+  # --- FONTS (Optional) ---
+  # Since your code uses 'Sora', you can uncomment this if you have the .ttf file
+  # fonts:
+  #   - family: Sora
+  #     fonts:
+  #       - asset: assets/Sora-Regular.ttf
